@@ -1,2 +1,2 @@
 # Estagio
-Um repositório criado para expor projetos do estagio
+Um repositório criado para expor projetos do estágio
